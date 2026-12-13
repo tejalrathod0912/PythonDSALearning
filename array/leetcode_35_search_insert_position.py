@@ -66,3 +66,8 @@ print(answer1)
 answer1 = s.searchInsert([1,2,3,4,5,6,7,10],0)
 print(answer1)
 
+answer1 = s.searchInsert([1,2,3,4,5,6,7,10],0)
+print(answer1)
+
+
+
